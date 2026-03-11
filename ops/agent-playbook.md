@@ -2,7 +2,7 @@
 
 This file defines how the primary writer and specialist agents collaborate without corrupting voice or canon.
 
-Read [`AGENTS.md`](/Users/simonsmith/Scratch/2026-03-11-write-a-book/AGENTS.md) first. This file is subordinate to the repository-wide operating contract and focuses only on multi-agent collaboration patterns.
+Read [`AGENTS.md`](../AGENTS.md) first. This file is subordinate to the repository-wide operating contract and focuses only on multi-agent collaboration patterns.
 
 ## Global Rules
 
@@ -54,8 +54,8 @@ Read [`AGENTS.md`](/Users/simonsmith/Scratch/2026-03-11-write-a-book/AGENTS.md) 
 1. Primary writer completes a chapter batch.
 2. Specialist agents review in parallel against the same checkpoint.
 3. Primary writer consolidates findings.
-4. Accepted canon changes go into [`ops/decision-log.md`](/Users/simonsmith/Scratch/2026-03-11-write-a-book/ops/decision-log.md).
-5. Accepted draft defects and fixes go into [`ops/revision-log.md`](/Users/simonsmith/Scratch/2026-03-11-write-a-book/ops/revision-log.md).
+4. Accepted canon changes go into [`ops/decision-log.md`](decision-log.md).
+5. Accepted draft defects and fixes go into [`ops/revision-log.md`](revision-log.md).
 
 ## Output Format
 

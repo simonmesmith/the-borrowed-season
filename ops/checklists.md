@@ -4,7 +4,7 @@ Use these gates before advancing the manuscript.
 
 ## Concept Gate
 
-- At least three premise candidates scored in [`canon/vision.md`](/Users/simonsmith/Scratch/2026-03-11-write-a-book/canon/vision.md)
+- At least three premise candidates scored in [`canon/vision.md`](../canon/vision.md)
 - Selected premise pitch fits in one sentence
 - Protagonist want, need, and misbelief are explicit
 - Ending image is known

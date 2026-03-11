@@ -13,10 +13,10 @@ This workspace is for building a single 90,000-word speculative/literary crossov
 Before making changes:
 
 1. Read this file.
-2. Read [`README.md`](/Users/simonsmith/Scratch/2026-03-11-write-a-book/README.md) for project status and milestone context.
-3. Read [`canon/vision.md`](/Users/simonsmith/Scratch/2026-03-11-write-a-book/canon/vision.md) and [`canon/bible.md`](/Users/simonsmith/Scratch/2026-03-11-write-a-book/canon/bible.md).
-4. Read [`ops/checklists.md`](/Users/simonsmith/Scratch/2026-03-11-write-a-book/ops/checklists.md), [`ops/decision-log.md`](/Users/simonsmith/Scratch/2026-03-11-write-a-book/ops/decision-log.md), and [`ops/revision-log.md`](/Users/simonsmith/Scratch/2026-03-11-write-a-book/ops/revision-log.md).
-5. Read [`ops/agent-playbook.md`](/Users/simonsmith/Scratch/2026-03-11-write-a-book/ops/agent-playbook.md) if the task involves multi-agent review or drafting coordination.
+2. Read [`README.md`](README.md) for project status and milestone context.
+3. Read [`canon/vision.md`](canon/vision.md) and [`canon/bible.md`](canon/bible.md).
+4. Read [`ops/checklists.md`](ops/checklists.md), [`ops/decision-log.md`](ops/decision-log.md), and [`ops/revision-log.md`](ops/revision-log.md).
+5. Read [`ops/agent-playbook.md`](ops/agent-playbook.md) if the task involves multi-agent review or drafting coordination.
 
 ## Source of Truth
 
@@ -30,7 +30,7 @@ Before making changes:
 
 - Do not make silent canon changes.
 - Any draft change that alters facts must be reconciled in `canon/` or rejected.
-- All scene-level work must use stable `scene_id` values from [`manuscript/scenes.csv`](/Users/simonsmith/Scratch/2026-03-11-write-a-book/manuscript/scenes.csv).
+- All scene-level work must use stable `scene_id` values from [`manuscript/scenes.csv`](manuscript/scenes.csv).
 - Preserve a single primary narrative voice. Parallel agents may suggest alternatives, but they do not own final prose.
 - Use parallel agents for critique, continuity checking, market review, and option generation rather than unconstrained co-authoring.
 - Do not polish sentences before structure and character logic are stable.
@@ -38,12 +38,12 @@ Before making changes:
 
 ## Workflow Order
 
-1. Concept generation and scoring in [`canon/vision.md`](/Users/simonsmith/Scratch/2026-03-11-write-a-book/canon/vision.md)
+1. Concept generation and scoring in [`canon/vision.md`](canon/vision.md)
 2. Lock premise, protagonist arc, theme, and ending
-3. Expand [`canon/bible.md`](/Users/simonsmith/Scratch/2026-03-11-write-a-book/canon/bible.md)
-4. Build [`manuscript/outline.md`](/Users/simonsmith/Scratch/2026-03-11-write-a-book/manuscript/outline.md)
-5. Populate [`manuscript/scenes.csv`](/Users/simonsmith/Scratch/2026-03-11-write-a-book/manuscript/scenes.csv)
-6. Draft sequentially in [`manuscript/draft.md`](/Users/simonsmith/Scratch/2026-03-11-write-a-book/manuscript/draft.md)
+3. Expand [`canon/bible.md`](canon/bible.md)
+4. Build [`manuscript/outline.md`](manuscript/outline.md)
+5. Populate [`manuscript/scenes.csv`](manuscript/scenes.csv)
+6. Draft sequentially in [`manuscript/draft.md`](manuscript/draft.md)
 7. Run review cycles and update logs
 8. Revise in milestone order: `D1`, `D2`, `D3`, `RC`
 

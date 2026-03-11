@@ -5,7 +5,7 @@ This file becomes the canonical record for facts that affect continuity.
 ## Canon Rules
 
 - Add facts here once they are locked.
-- If the draft contradicts this file, reconcile the draft or record a canon change in [`ops/decision-log.md`](/Users/simonsmith/Scratch/2026-03-11-write-a-book/ops/decision-log.md).
+- If the draft contradicts this file, reconcile the draft or record a canon change in [`ops/decision-log.md`](../ops/decision-log.md).
 - Prefer concise factual entries over interpretive notes.
 
 ## Characters
