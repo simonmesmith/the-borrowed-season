@@ -2,7 +2,7 @@
 
 This repository is an experiment in AI-assisted novel writing centered on *The Borrowed Season*, a speculative/literary story developed and drafted in collaboration with GPT-5.4.
 
-Read [`AGENTS.md`](/Users/simonsmith/Scratch/2026-03-11-write-a-book/AGENTS.md) first. It is the primary operating contract for future agents working in this repository.
+Read [`AGENTS.md`](AGENTS.md) first. It is the primary operating contract for future agents working in this repository.
 
 ## What This Is
 
@@ -29,7 +29,7 @@ Read [`AGENTS.md`](/Users/simonsmith/Scratch/2026-03-11-write-a-book/AGENTS.md) 
 - `canon/` is the source of truth for story facts.
 - `manuscript/` contains the outline, scene ledger, and active draft.
 - `ops/` contains workflow rules, review roles, checklists, and logs.
-- [`ops/implementation-plan.md`](/Users/simonsmith/Scratch/2026-03-11-write-a-book/ops/implementation-plan.md) preserves the original execution plan that established this workspace.
+- [`ops/implementation-plan.md`](ops/implementation-plan.md) preserves the original execution plan that established this workspace.
 
 ## Milestones
 
@@ -41,40 +41,40 @@ Read [`AGENTS.md`](/Users/simonsmith/Scratch/2026-03-11-write-a-book/AGENTS.md) 
 
 ## Workflow Summary
 
-1. Generate and score multiple premise candidates in [`canon/vision.md`](/Users/simonsmith/Scratch/2026-03-11-write-a-book/canon/vision.md).
+1. Generate and score multiple premise candidates in [`canon/vision.md`](canon/vision.md).
 2. Lock the selected concept, protagonist arc, thematic spine, and ending.
-3. Expand the story bible in [`canon/bible.md`](/Users/simonsmith/Scratch/2026-03-11-write-a-book/canon/bible.md).
-4. Build the structural outline in [`manuscript/outline.md`](/Users/simonsmith/Scratch/2026-03-11-write-a-book/manuscript/outline.md).
-5. Plan all scenes in [`manuscript/scenes.csv`](/Users/simonsmith/Scratch/2026-03-11-write-a-book/manuscript/scenes.csv) before prose drafting.
-6. Draft sequentially in [`manuscript/draft.md`](/Users/simonsmith/Scratch/2026-03-11-write-a-book/manuscript/draft.md).
-7. Run parallel specialist reviews after chapter batches and log accepted changes in [`ops/decision-log.md`](/Users/simonsmith/Scratch/2026-03-11-write-a-book/ops/decision-log.md) and [`ops/revision-log.md`](/Users/simonsmith/Scratch/2026-03-11-write-a-book/ops/revision-log.md).
+3. Expand the story bible in [`canon/bible.md`](canon/bible.md).
+4. Build the structural outline in [`manuscript/outline.md`](manuscript/outline.md).
+5. Plan all scenes in [`manuscript/scenes.csv`](manuscript/scenes.csv) before prose drafting.
+6. Draft sequentially in [`manuscript/draft.md`](manuscript/draft.md).
+7. Run parallel specialist reviews after chapter batches and log accepted changes in [`ops/decision-log.md`](ops/decision-log.md) and [`ops/revision-log.md`](ops/revision-log.md).
 8. Revise in this order: structure, character/emotion, prose, continuity, copy cleanup, packaging.
 
 ## Resume Protocol
 
 When resuming work in a future session:
 
-1. Read [`AGENTS.md`](/Users/simonsmith/Scratch/2026-03-11-write-a-book/AGENTS.md).
+1. Read [`AGENTS.md`](AGENTS.md).
 2. Read this file.
-3. Read [`canon/vision.md`](/Users/simonsmith/Scratch/2026-03-11-write-a-book/canon/vision.md) and [`canon/bible.md`](/Users/simonsmith/Scratch/2026-03-11-write-a-book/canon/bible.md).
-4. Inspect [`ops/decision-log.md`](/Users/simonsmith/Scratch/2026-03-11-write-a-book/ops/decision-log.md) and [`ops/revision-log.md`](/Users/simonsmith/Scratch/2026-03-11-write-a-book/ops/revision-log.md) for unresolved changes.
-5. Read [`ops/agent-playbook.md`](/Users/simonsmith/Scratch/2026-03-11-write-a-book/ops/agent-playbook.md) if the task needs multi-agent review coordination.
+3. Read [`canon/vision.md`](canon/vision.md) and [`canon/bible.md`](canon/bible.md).
+4. Inspect [`ops/decision-log.md`](ops/decision-log.md) and [`ops/revision-log.md`](ops/revision-log.md) for unresolved changes.
+5. Read [`ops/agent-playbook.md`](ops/agent-playbook.md) if the task needs multi-agent review coordination.
 6. Only then continue concept work, outlining, drafting, or revision.
 
 ## Current Status
 
 - Working title locked: *The Borrowed Season*
-- Selected premise, protagonist arc, theme, and ending image locked in [`canon/vision.md`](/Users/simonsmith/Scratch/2026-03-11-write-a-book/canon/vision.md)
-- Core canon established in [`canon/bible.md`](/Users/simonsmith/Scratch/2026-03-11-write-a-book/canon/bible.md)
-- Structural outline completed in [`manuscript/outline.md`](/Users/simonsmith/Scratch/2026-03-11-write-a-book/manuscript/outline.md)
-- Scene ledger populated in [`manuscript/scenes.csv`](/Users/simonsmith/Scratch/2026-03-11-write-a-book/manuscript/scenes.csv)
-- Current public manuscript file is an in-progress `D1` draft in [`manuscript/draft.md`](/Users/simonsmith/Scratch/2026-03-11-write-a-book/manuscript/draft.md) at roughly 12.8k words
-- Opening-batch and full-manuscript structure, prose, and market reviews completed; accepted findings logged in [`ops/revision-log.md`](/Users/simonsmith/Scratch/2026-03-11-write-a-book/ops/revision-log.md)
+- Selected premise, protagonist arc, theme, and ending image locked in [`canon/vision.md`](canon/vision.md)
+- Core canon established in [`canon/bible.md`](canon/bible.md)
+- Structural outline completed in [`manuscript/outline.md`](manuscript/outline.md)
+- Scene ledger populated in [`manuscript/scenes.csv`](manuscript/scenes.csv)
+- Current public manuscript file is an in-progress `D1` draft in [`manuscript/draft.md`](manuscript/draft.md) at roughly 12.8k words
+- Opening-batch and full-manuscript structure, prose, and market reviews completed; accepted findings logged in [`ops/revision-log.md`](ops/revision-log.md)
 - `D1` structural revision has advanced through the middle and ending, with the strategy-loop compressed in `S008`/`S016`, denouement consolidation applied across `S024`-`S027`, and supporting-character motivation strengthened in the revised draft
 - Targeted `D2` character / prose work has also begun in the manuscript, including earlier transfer-mechanism clarification, Nico/Daniel/Safiya/Anton reinforcement, and an initial reduction of repeated aphoristic and stage-direction habits
 - Next step: continue the dedicated `D2` pass across the full manuscript, especially aphorism density, one-line paragraph culling, and thematic overstatement cleanup now that the structural compression is in place
 
 ## Reader Export
 
-- A lightweight reader edition for the current draft lives at [`exports/the-borrowed-season-reader.md`](/Users/simonsmith/Scratch/2026-03-11-write-a-book/exports/the-borrowed-season-reader.md)
-- A matching EPUB for easier reading lives at [`exports/the-borrowed-season-reader.epub`](/Users/simonsmith/Scratch/2026-03-11-write-a-book/exports/the-borrowed-season-reader.epub)
+- A lightweight reader edition for the current draft lives at [`exports/the-borrowed-season-reader.md`](exports/the-borrowed-season-reader.md)
+- A matching EPUB for easier reading lives at [`exports/the-borrowed-season-reader.epub`](exports/the-borrowed-season-reader.epub)
