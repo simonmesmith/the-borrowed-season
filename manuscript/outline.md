@@ -5,7 +5,7 @@ Build the novel from large-scale movement down to chapter-level execution.
 ## Global Targets
 
 - Target length: 90,000 words
-- Approximate chapter count: 27
+- Approximate chapter count: 25
 - Approximate scene count: 27
 - POV strategy: Close third person on Mara Vale with embedded documents only if later justified
 - Narrative tense: Past

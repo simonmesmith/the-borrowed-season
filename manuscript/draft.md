@@ -27,6 +27,8 @@ Nineteen, the file said. Voluntary donor. Civic Resilience adjunct placement pen
 
 Complications had become the system's favourite noun because it let everyone walk away from verbs.
 
+Chronological transfer was not organ trade, though the ministry loved any comparison that kept the public imagination inside familiar rooms. Clinics modeled projected healthy years, harvested more donor capacity than any recipient would ever receive, and converted the loss into additional probable health at the other end. The arithmetic was ugly enough that poor bodies kept disappearing into the margins to make the gains look clean.
+
 The custody officers brought Owen in on a transport chair instead of a gurney, which was meant to suggest he had agency left. He was thin in the way illness and poverty sometimes resembled discipline from a distance. Sweat had pasted his hair to his forehead. His mouth hung open as if the room's air had to be bitten before it could be used.
 
 "He needs a hospital," Mara said.
@@ -281,7 +283,7 @@ Active contract. Three months old. Pre-cleared for emergency reserve compatibili
 
 The administrator adjusted his cuffs. "In some cases twenty-four hours. In others less."
 
-There it was: the polite timetable for losing him.
+The timetable for losing him had acquired polite language.
 
 Mara stared at the secure tablet on his desk and saw reflected in its dark screen what the original sale had done to her face: the fine papering at the jawline, the silver in her hair that had arrived in clumps after Nico's surgery, the exhaustion that sat now in her skin like weather. Fifteen years paid in advance and still accruing interest.
 
@@ -337,7 +339,7 @@ Mara sat on the stool across from her. "And you told him."
 
 "I told him you were thirty when you sold the years and forty-five when your knees learned to predict weather. I told him there are facts and there is family, and the family had made a religion out of confusing them."
 
-There it was. Ruth's mercy always arrived carrying a knife.
+Ruth's mercy always arrived carrying a knife.
 
 "He joined Civic Resilience," Mara said. Saying it aloud made it worse. "Three months ago."
 
@@ -439,7 +441,7 @@ Safiya nodded. "Civic Resilience runs two lists under heat authority. Public vol
 
 "Because the system already knows his body can be narrated as gratitude."
 
-That sentence made Mara look up sharply. Safiya did not flinch from it.
+Safiya said it without flinching.
 
 "When the dome order lands," Safiya said, "the public list becomes cover. Volunteers get re-screened for resilience. Protected matches get pushed to readiness. First review overnight. Second by morning handoff. If recipient demand is ugly enough, they do not wait for daylight."
 
@@ -470,6 +472,22 @@ Mara moved through the station asking for Nico by first name only. Nobody questi
 Nico stood at a folding table with a cooler at his feet and a tablet in his hands. He had grown into Daniel's height and somehow kept Mara's expression of concentrated impatience. Sweat darkened the neck of his shirt. The scar from the surgery crossed high on his chest beneath the fabric, invisible from here and yet more present to Mara than anything else in sight.
 
 He was good at this. That was the terrible part.
+
+A woman with a stroller tried to hand her place in line to an older man swaying under the mist rig. Nico stopped her gently.
+
+"You have the baby," he said. "You stay in the shade."
+
+"He needs it more."
+
+"Maybe. That's not the same problem."
+
+He guided the man toward a chair, handed the woman two electrolyte packets, and signalled a nurse without looking pleased with himself. Later, when the supervisor offered to send him home before the late orientation block, Mara saw him shake his head.
+
+"I'm fine," he said. "I can close. People get worse after dark."
+
+"You already pulled extra hours."
+
+"Then write down that I volunteered."
 
 An elderly man began to wobble near the mist line. Nico moved before anyone else did, guiding him down, speaking in the low calm voice Mara remembered from childhood nights when he used to soothe himself by comforting other people. A nurse looked up from the cot line and took direction from him without resentment. Useful, the program would write beside his name. Reliable. Public-facing. The kind of body a state preferred to consume ceremonially.
 
@@ -505,13 +523,13 @@ She was old enough to know pride could be the leash. Now she knew where the leas
 
 [Scene ID: S008]
 
-That evening the apartment filled with too many strategies and not enough air.
+That evening the apartment filled with deadline instead of argument.
 
 Daniel arrived first with groceries Mara had not asked for and would still use. Safiya came twenty minutes later, damp-haired from the tunnels, carrying a drive sealed in plastic as if water and law were equally hostile environments. Mara put the cooling-station vehicle number, supervisor name, and intake window on a legal pad between them. The three of them stood around the kitchen table under the weak spin of the fan and reviewed, in ugly sequence, what they knew.
 
 Active contract. Emergency acceleration clause. Hidden queue. Heat dome expected by midnight. Readiness intake at 21:40 the next night if the schedule held, sooner if the declaration moved faster than forecast.
 
-"Then we file for injunction and stay inside process," Daniel said, as if the courts had not spent the week demonstrating their speed for wealthy emergencies and their philosophy for all others.
+"Then we file for injunction and stay inside process," Daniel said.
 
 "Injunction on what evidence?" Mara asked. "A dead donor's whisper and contraband footage?"
 
@@ -556,6 +574,10 @@ Daniel stared at her. "Fine what?"
 "Fine, we stop pretending I can file my way out of this."
 
 The room went very quiet.
+
+"No more family improvisation," Mara said. "We do three things only. Safiya gets me into the clinic. Daniel tracks every official notice Nico receives. I push court and records until they have to show their hand in public. If we start inventing a dozen versions of rescue, they win by making us waste the night."
+
+Daniel looked as if he wanted to object and decided, finally, that there was no time left to spend on dignity.
 
 Outside, a siren rose and fell somewhere west, swallowed by heat.
 
@@ -681,7 +703,7 @@ For the first time his composure slipped. "How old?"
 
 "And yet."
 
-Anton looked past her at the darkening city. "There are pools even I don't have direct access to now."
+Anton looked past her at the darkening city. On the shelf beside the screen sat a framed photograph turned half toward the wall: Anton younger, another woman laughing into wind, a garden railing behind them. He set the glass down too carefully before answering. "There are pools even I don't have direct access to now."
 
 "That is not the comfort speech you think it is."
 
@@ -718,6 +740,12 @@ The judge pinched the bridge of her nose. Heat had taken the starch out of every
 Noon tomorrow was still long enough for the weather to do the ministry's work for it.
 
 Outside the courtroom reporters were already clustering around another case, one involving cooling-center closures and three deaths in east-end housing. The whole city was beginning to smell singed at the edges. Mara descended the courthouse steps into light bright enough to hurt and checked her phone.
+
+Three missed calls from Daniel. One voicemail.
+
+She played it before Safiya reached her.
+
+"I went to the clinic," Daniel said, too fast, street noise behind him. "Visitor desk first, then volunteer intake. They wouldn't confirm anything, but a kid at the side entrance said Nico's been asking about late shifts and tunnel routing. He left with a paper map he hid in his sleeve when he saw me. Call me back."
 
 Heat emergency declaration expected by midnight, one alert read.
 
@@ -767,7 +795,7 @@ Celia's expression did not change, which was answer enough to make the next one 
 
 Celia folded her hands. "Ms. Vale, I understand that you have history with the system. People who have sacrificed for their families often feel strongly about public misunderstandings."
 
-There it was. The seduction beneath the threat. You are one of our exemplary wounded. Be grateful your damage is legible.
+The seduction beneath the threat was plain enough. You are one of our exemplary wounded. Be grateful your damage is legible.
 
 Mara stood and moved toward the dashboard wall before anyone could stop her. On one display a reserve-allocation map pulsed red over the city. Hospital clusters were marked. So were private towers. Government residences. Corporate continuity suites. The labels were coded, but not enough.
 
@@ -843,7 +871,7 @@ Mara kept her hands still by force. "So you thought the answer was to sell yours
 
 "I thought maybe if I did one thing that mattered, you could stop working like you're outrunning a sentence."
 
-There it was. Not rebellion. Devotion distorted into transaction.
+Not rebellion. Devotion distorted into transaction.
 
 "Nico, listen to me."
 
@@ -869,8 +897,6 @@ Nico's voice dropped. "You always make yourself the wall. You never let anybody 
 
 "Because you don't know how to love anyone without disappearing."
 
-The sentence hit with Ruth's accuracy and his own. For a moment Mara could not answer. The platform seemed to tilt under the weight of what he had learned from her without her consent.
-
 When the train finally screamed in, Nico stepped back.
 
 "Don't come to the station tomorrow," he said. "If you make a scene they'll mark me unstable and move me out of volunteer track now. At least this way I get to choose how I walk in."
@@ -891,7 +917,7 @@ The loft smelled of machine oil and rain that had not yet arrived. Below them th
 
 When she finished, Ruth turned a brass gear between finger and thumb.
 
-"Well," she said. "There it is."
+"So now he knows what house he was raised in," she said.
 
 "If by it you mean my total failure as a mother, yes."
 
@@ -937,7 +963,7 @@ When she rose, Ruth pressed a packet of late-season seeds into her palm. Tomato,
 
 [Scene ID: S015]
 
-Daniel's apartment was tidy in the style of a man who believed order could prevent recurrence.
+Daniel's apartment was tidy in the style of a man who believed order could delay recurrence.
 
 Books aligned. Shoes paired. The kitchen counter clear except for a kettle and a bowl of peaches going soft in the heat. Mara entered with the disclosure order in one hand and anger still fresh enough to use.
 
@@ -967,7 +993,7 @@ Beneath it, an automated Civic Resilience reminder: NIGHT INTAKE 21:40. PREPARED
 
 "You had this and still waited?" she asked.
 
-"You thought omission would protect him," Mara said.
+"You thought omission would protect him," Daniel said.
 
 "Didn't you?"
 
@@ -1011,55 +1037,49 @@ He nodded once, not because he liked the terms but because at last they were ter
 
 [Scene ID: S016]
 
-The safe room under the PATH had once been a maintenance office. Now it held folding chairs, a hot plate, three dead phones charging from a stolen strip, and enough contraband records to destabilize a province if anyone with power intended destabilization.
+They did not argue in the safe room this time. Mara arrived to motion.
 
-Safiya spread donor logs across the table in neat rows. Mara sorted them by program code while the tunnel shook intermittently with trains overhead. Daniel's screenshot sat between them beside a hand-drawn map of the transfer stop he had finally remembered from Nico's joke.
+Safiya had already packed the donor logs into courier sleeves, burned one old badge with a heat pen to blur the photo edge, and pinned a maintenance route over the table with a butter knife. The room smelled of instant coffee and overheated wiring. Somewhere above them a train passed with the heavy sound of a city deciding things out of sight.
 
-"If we leak partial files now," Safiya said, "they'll spend all day denying and all night shredding."
+"Annex access at 21:10," Safiya said. "Anton gets us twelve minutes if he doesn't lose his nerve."
 
-"If we leak partial files now, they'll call it manipulated and keep Nico moving."
+"He won't."
 
-"If we wait for perfect proof, he'll still be moving."
+"You say that like men haven't built entire careers out of it."
 
-They had been circling the same argument for an hour, each woman defending her native superstition. Safiya believed only exposure was real. Mara still believed, against evidence and dignity, that evidence should be built to survive attack.
+She was moving too quickly. Mara saw it in the dropped cable on the floor, the duplicate badge left upside down, the way Safiya checked the same pocket twice before realizing the drive was already in her hand.
 
-At last Safiya stopped, one hand flat on the table. "Fine. Here is the part where I give you the thing that makes you distrust me properly."
+"When did you last sleep?" Mara asked.
 
-Mara said nothing.
+"Irrelevant."
 
-"I signed off on stability reports," Safiya said. "For years. Not all of them. Enough. Donors who should have been held, flagged, taken off cycle. Supervisors leaned. The ministry liked low complication numbers. I told myself I was shaving edges off an ugly system instead of feeding it."
+"Usually a lie."
 
-The tunnel hummed around them.
+Safiya bent to pick up the cable and knocked the butter knife to the floor hard enough to make them both flinch. For a second she stayed crouched there, one hand flat to the concrete.
+
+"They used to send me into donor recovery because I was calm," she said. "That was the compliment. Not kind. Not careful. Calm. I could tell someone they were stable while their heart rate tried to leave through the ceiling."
+
+Mara waited.
+
+"I signed off on those reports," Safiya said. "Enough of them that the graph looked clean. I told myself I was buying people a few extra hours between cycles, shaving the edge off the room. Then Owen happened, and the woman in bay four last night, and all I could think was that I had spent years teaching myself not to shake."
 
 "Why leave?" Mara asked.
 
 "Because eventually the edges were people I could name."
 
-The confession landed without theatre because theatre would have made it easier. Mara looked at the records between them and understood that the alliance had just improved by becoming dirtier. Purity was for propaganda. Truth usually arrived carrying fingerprints.
+Mara picked up the knife and set it back on the map. "Good. Keep shaking. It means you're counting properly."
 
-"Daniel finally gave me Nico's intake notice," Mara said. "Tonight is no longer theory. He also gave me a route inside the tunnel transfer."
+Safiya gave a short, startled laugh that did not survive into comfort.
 
-"So we pull Nico at the stop," Safiya said.
+"Daniel got me Nico's intake notice and the tunnel route," Mara said. "If the annex fails, we use it. If the annex works, we make the route unnecessary."
 
-Mara imagined it: one mother, one courier, a frightened nineteen-year-old who still believed becoming useful was the same thing as consent. Even if they reached him, the system would absorb the scene as family instability and continue elsewhere.
+"That sounded almost optimistic."
 
-"No," she said. "Not unless it is the last available failure."
+"It was logistical."
 
-Safiya looked at her sharply.
+Safiya straightened, wiped both palms on her jacket, and finally stopped pretending the tremor in her left hand was weather.
 
-"If I grab him alone, they make me the story," Mara said. "Damaged mother. Panicked family. One more woman trying to pay privately. I need the records first. I need the room bigger than us."
-
-"Do you still have access through your old credentials?" she asked.
-
-Safiya blinked. "That's your response?"
-
-"My response is later. Answer the question."
-
-Very slowly, Safiya smiled. It was not warmth exactly, but recognition of shared method. "Some. Enough to get us into the annex if we move tomorrow night."
-
-"Then tomorrow night we move."
-
-Outside the safe room someone coughed in the tunnel and kept walking. The city above them was loading itself toward emergency. Under it, two compromised women prepared to steal the paperwork that might finally make the compromise visible.
+"All right," she said. "Then let's go steal the province's conscience."
 
 ## Chapter 17
 
@@ -1203,7 +1223,7 @@ He turned the screen toward her. Emails, ethics memos, private acknowledgments o
 
 "There are recipients who did not know," Anton said. "Children. Septic mothers. People who would have died cleanly by the public numbers. When this opens, they will hear that their survival was purchased through hidden extraction. Do you understand what that will do?"
 
-Mara did understand, and disliked being made to. Moral clarity had always been easier before innocent beneficiaries entered the room.
+Mara understood and disliked being made to.
 
 "Ending the market doesn't erase the saved," she said.
 
@@ -1277,7 +1297,7 @@ Years returned. The sentence entered her body like narcotic fantasy. Knees that 
 
 Bad actors. Not design. Never design.
 
-Mara closed her eyes. The corridor noise dimmed. Behind her a newsroom prepared to publish evidence that could collapse a regime of managed sacrifice. In her ear the state offered what it had spent fifteen years teaching her to want: private relief, family protection, damage made less visible.
+Mara closed her eyes. The corridor noise dimmed. Behind her a newsroom prepared to publish evidence that could collapse the system. In her ear the state offered what it had spent fifteen years teaching her to want: private relief, family protection, damage made less visible.
 
 Not justice. Just restoration for the chosen wounded.
 
@@ -1399,7 +1419,7 @@ He flinched. Good.
 
 Another official approached, older, ministry badge still clipped on though everyone else's authority was now becoming optional. "Ms. Vale," he said quietly. "There is a narrow path here. If you agree to immediate compensatory transfer review, we can offset Mr. Vale's extraction need with donor substitution. Your prior file makes you eligible for accelerated contribution."
 
-There it was. The old altar, rolled into the hall on efficient shoes.
+The old altar arrived on efficient shoes.
 
 For one vertiginous second Mara saw herself say yes. Saw the room relax around the familiar morality. Mother pays. Son released. History repeats in a form everyone knows how to process.
 
@@ -1441,7 +1461,7 @@ When orderlies finally wheeled him out, it was toward observation, not extractio
 
 [Scene ID: S024]
 
-The courthouse steps became a civic confession booth by noon.
+The courthouse steps became a civic confession booth by noon. Two days later Mara collapsed at Ruth's loft with the cameras still not finished with them.
 
 Cameras crowded the railings. Commentators narrated scandal with the crude appetite of people who had discovered morality could trend. Heat shimmered above the pavement. Reporters called Mara's name until it ceased sounding singular.
 
@@ -1467,13 +1487,11 @@ She sat beside him. The stone radiated heat through her clothes.
 
 Below them the city kept moving under scandal, not transformed yet, not healed, but at least briefly forced to watch its own accounting in daylight.
 
-## Chapter 25
-
 [Scene ID: S025]
 
-The crash came two days later at Ruth's loft.
+The crash came forty-eight hours later at Ruth's loft.
 
-Adrenaline had borrowed against her body with the same arrogance as any lender. Once the hearings, statements, calls, and hospital visits slowed, Mara's legs went soft beneath her on the narrow stair and Ruth caught just enough of her to turn the fall into an undignified seated collapse.
+Adrenaline had borrowed against Mara's body with the same arrogance as any lender. Once the hearings, statements, calls, and hospital visits slowed, her legs went soft beneath her on the narrow stair and Ruth caught just enough of her to turn the fall into an undignified seated collapse.
 
 "Good," Ruth said once Mara was on the cot in the back room. "Now lie there and be furious instead of dead."
 
@@ -1505,15 +1523,17 @@ Ruth came over then, not gentle exactly, just present. She put a hand on Mara's 
 
 Receiving care felt less virtuous than giving it. More embarrassing. More difficult. It also, Mara noticed dimly, kept her alive.
 
-## Chapter 26
+## Chapter 25
 
 [Scene ID: S026]
 
-Two weeks later the lakefront cooling garden smelled of wet soil instead of triage.
+Two weeks later the lakefront cooling garden smelled of wet soil instead of triage. By evening Mara and Nico were on the rooftop above the housing block with Ruth's seed packets between them.
 
 The city had suspended market transfers pending criminal and civil review. Nobody knew what would replace them. Hospitals were improvising. Recipients were frightened. Donor families were angrier than fear usually permitted. Out of that mess, as often happened, committees had bloomed. So had collectives.
 
-Safiya sat on the edge of a raised planter, smoking nothing, one unlit cigarette tucked behind her ear for emphasis. "There it is," she said as Mara approached. "The face of a woman considering becoming a symbol against her will."
+Safiya sat on the edge of a raised planter near the irrigation tanks, smoking nothing, one unlit cigarette tucked behind her ear for emphasis. Behind her the Gardiner carried a low steady growl toward the west and the lake light made every sheet of damp plywood look briefly expensive.
+
+"The face," she said as Mara approached, "of a woman considering becoming a symbol against her will."
 
 "I was hoping for private collapse."
 
@@ -1539,17 +1559,13 @@ Mara looked over the filing again. Shared case. Shared record. Shared risk. The 
 
 "All right," she said. "I'm in."
 
-Safiya nodded once, as if anything warmer would insult them both. "Good. I hate founding myths. Better to start with paperwork."
+Safiya nodded once. "Good. I hate founding myths. Better to start with paperwork."
 
-For the first time in weeks Mara smiled without effort.
-
-## Chapter 27
+By the time Mara climbed to the roof above the housing block, the wind had picked up off the lake.
 
 [Scene ID: S027]
 
-The rooftop garden sat above a civic housing block within sight of the lake.
-
-Wind moved through the mesh fencing with a low, patient sound. Salvaged bins lined the roof in uneven rows, filled with dark soil that still looked improbable against the skyline. The heat had broken days ago, but the city had not yet decided what season it was in now that one of its governing bargains had been interrupted.
+Salvaged bins lined the roof in uneven rows, filled with dark soil that still looked improbable against the skyline. The heat had broken days ago, but the city had not yet decided what season it was in now that one of its governing bargains had been interrupted.
 
 Nico knelt beside a planter box with the packet of seeds Ruth had given Mara. He had lost some weight in the clinic and gained back a different kind of stillness. The surgery scar showed when his shirt shifted. It no longer looked to Mara like an invoice. Only history.
 
@@ -1563,7 +1579,7 @@ Nico knelt beside a planter box with the packet of seeds Ruth had given Mara. He
 
 He smiled at that, brief and real.
 
-They worked in companionable uncertainty, pressing seeds into soil with the care of amateurs and the seriousness of people who had lately learned what bad systems called pragmatism. Below them traffic moved. Sirens rose and faded. Somewhere to the east a cooling station announcement echoed faintly across concrete.
+They worked in companionable uncertainty, pressing seeds into soil with the care of amateurs and the seriousness of people who had lately learned what bad systems called pragmatism. Below them traffic moved. Sirens rose and faded. Somewhere east, beyond the old towers and the rail corridor, a cooling-station announcement echoed faintly across concrete.
 
 "I keep thinking they'll start it again," Nico said.
 
@@ -1571,26 +1587,14 @@ They worked in companionable uncertainty, pressing seeds into soil with the care
 
 "And if they do?"
 
-Mara covered the last seed with dirt and brushed her hands clean on her jeans. "Then we make it expensive."
+Mara covered the last seed with dirt and brushed her hands clean on her jeans. "Then we stop them."
 
-He looked at her for a long moment. "I thought you were going to say we stop them."
+He looked at her for a long moment. The wind pushed hair into his eyes. He looked nineteen then, not emblematic, not redeemed, just young and frightened and still here.
 
-"That too. But first we stop pretending they get to call cruelty efficient."
+"I'm sorry," he said quietly. "For trying to disappear into it."
 
-Nico nodded. The wind pushed hair into his eyes. He looked nineteen then, not emblematic, not redeemed, just young and frightened and still here.
+"I know," she said. "You don't have to pay me back for staying alive."
 
-"I'm sorry," he said quietly. "For trying to..."
+He nodded once, as if the sentence needed handling more than answer.
 
-"I know."
-
-"I didn't know another shape for it."
-
-Mara looked out over the roofs, the towers, the strips of lake light breaking through haze. All that city below, still full of ledgers, still full of people who would prefer every difficult truth be handled somewhere else. Then she looked back at her son, at the small green possibility waiting under dark soil.
-
-"Neither did I," she said.
-
-That was as close to absolution as either of them required.
-
-They watered the bins with reclaimed rain from a blue drum by the fence. The water darkened the soil almost instantly. Nothing visible changed at first. Then the whole roof seemed to hold itself differently, not improved, not saved, only entered into care.
-
-At dusk the wind came off the lake cooler than forecast and moved over their faces like something not owned.
+Below them the city kept moving through scandal, weather, and repair. On the roof the soil held the day's warmth a little longer. Mara pressed one last seed into place and covered it with her thumb, not certain what would take, only certain that tending and purchase had never been the same craft.

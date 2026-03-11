@@ -57,5 +57,6 @@ When resuming work in a future session:
 - Full scene ledger now marked drafted in [`manuscript/scenes.csv`](/Users/simonsmith/Scratch/2026-03-11-write-a-book/manuscript/scenes.csv)
 - Complete rough `D0` manuscript drafted in [`manuscript/draft.md`](/Users/simonsmith/Scratch/2026-03-11-write-a-book/manuscript/draft.md)
 - Opening-batch and full-manuscript structure, prose, and market reviews completed; accepted findings logged in [`ops/revision-log.md`](/Users/simonsmith/Scratch/2026-03-11-write-a-book/ops/revision-log.md)
-- `D1` structural revision has begun in the manuscript, with opening-promise revisions applied to `S003`-`S004` and late-act causality / climax-payoff revisions applied to `S017`-`S023`
-- Next step: continue `D1` across the remaining middle-act sequences, then move to `D2` character and prose tightening once structure is stable
+- `D1` structural revision has advanced through the middle and ending, with the strategy-loop compressed in `S008`/`S016`, denouement consolidation applied across `S024`-`S027`, and supporting-character motivation strengthened in the revised draft
+- Targeted `D2` character / prose work has also begun in the manuscript, including earlier transfer-mechanism clarification, Nico/Daniel/Safiya/Anton reinforcement, and an initial reduction of repeated aphoristic and stage-direction habits
+- Next step: continue the dedicated `D2` pass across the full manuscript, especially aphorism density, one-line paragraph culling, and thematic overstatement cleanup now that the structural compression is in place
