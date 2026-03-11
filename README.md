@@ -54,5 +54,6 @@ When resuming work in a future session:
 - Selected premise, protagonist arc, theme, and ending image locked in [`canon/vision.md`](/Users/simonsmith/Scratch/2026-03-11-write-a-book/canon/vision.md)
 - Core canon established in [`canon/bible.md`](/Users/simonsmith/Scratch/2026-03-11-write-a-book/canon/bible.md)
 - Structural outline completed in [`manuscript/outline.md`](/Users/simonsmith/Scratch/2026-03-11-write-a-book/manuscript/outline.md)
-- Full initial scene ledger created in [`manuscript/scenes.csv`](/Users/simonsmith/Scratch/2026-03-11-write-a-book/manuscript/scenes.csv)
-- Drafting not started; repository is ready for sequential `D0` scene drafting beginning with `S001`
+- Full scene ledger now marked drafted in [`manuscript/scenes.csv`](/Users/simonsmith/Scratch/2026-03-11-write-a-book/manuscript/scenes.csv)
+- Complete rough `D0` manuscript drafted in [`manuscript/draft.md`](/Users/simonsmith/Scratch/2026-03-11-write-a-book/manuscript/draft.md)
+- Next step: run opening-batch and full-manuscript review cycles, then begin `D1` structural revision
