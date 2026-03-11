@@ -50,8 +50,9 @@ When resuming work in a future session:
 
 ## Current Status
 
-- Workspace initialized
-- Concept generation not started
-- Selected premise not yet locked
-- Outline not yet built
-- Drafting not started
+- Working title locked: *The Borrowed Season*
+- Selected premise, protagonist arc, theme, and ending image locked in [`canon/vision.md`](/Users/simonsmith/Scratch/2026-03-11-write-a-book/canon/vision.md)
+- Core canon established in [`canon/bible.md`](/Users/simonsmith/Scratch/2026-03-11-write-a-book/canon/bible.md)
+- Structural outline completed in [`manuscript/outline.md`](/Users/simonsmith/Scratch/2026-03-11-write-a-book/manuscript/outline.md)
+- Full initial scene ledger created in [`manuscript/scenes.csv`](/Users/simonsmith/Scratch/2026-03-11-write-a-book/manuscript/scenes.csv)
+- Drafting not started; repository is ready for sequential `D0` scene drafting beginning with `S001`

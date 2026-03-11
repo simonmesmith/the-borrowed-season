@@ -11,9 +11,9 @@ Use this file for active drafting until chapter splitting becomes necessary.
 
 ## Front Matter
 
-- Working title:
+- Working title: *The Borrowed Season*
 - Draft stage: D0
-- Current word count:
+- Current word count: 0
 
 ## Chapter 1
 
