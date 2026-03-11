@@ -56,4 +56,6 @@ When resuming work in a future session:
 - Structural outline completed in [`manuscript/outline.md`](/Users/simonsmith/Scratch/2026-03-11-write-a-book/manuscript/outline.md)
 - Full scene ledger now marked drafted in [`manuscript/scenes.csv`](/Users/simonsmith/Scratch/2026-03-11-write-a-book/manuscript/scenes.csv)
 - Complete rough `D0` manuscript drafted in [`manuscript/draft.md`](/Users/simonsmith/Scratch/2026-03-11-write-a-book/manuscript/draft.md)
-- Next step: run opening-batch and full-manuscript review cycles, then begin `D1` structural revision
+- Opening-batch and full-manuscript structure, prose, and market reviews completed; accepted findings logged in [`ops/revision-log.md`](/Users/simonsmith/Scratch/2026-03-11-write-a-book/ops/revision-log.md)
+- `D1` structural revision has begun in the manuscript, with opening-promise revisions applied to `S003`-`S004` and late-act causality / climax-payoff revisions applied to `S017`-`S023`
+- Next step: continue `D1` across the remaining middle-act sequences, then move to `D2` character and prose tightening once structure is stable

@@ -12,8 +12,8 @@ Use this file for active drafting until chapter splitting becomes necessary.
 ## Front Matter
 
 - Working title: *The Borrowed Season*
-- Draft stage: D0
-- Current word count: 10900
+- Draft stage: D1
+- Current word count: 12788
 
 ## Chapter 1
 
@@ -213,6 +213,18 @@ Reserve.
 
 Mara felt the code from Owen's packet settle into place with a heavier click. Civic Resilience was not merely cleaning up private contracts or moving debtors through a public channel. It was tied to the emergency reserve pool, the one sold to the public as a necessary backstop for hospitals during heat events and disaster surges. The system that was supposed to move years where they were medically urgent had reached into custody, into a dying boy's body, and somehow into Nico's history.
 
+"How quickly does reserve authority go live once the heat emergency is called?" she asked.
+
+The clerk's expression changed before she could stop it. "You did not hear this from me."
+
+"I hear almost nothing officially."
+
+"Then hear that the first acceleration review happens as soon as public-health signs the dome order. Seventy-two hours, sometimes less if clinics pre-clear the candidates."
+
+Seventy-two hours.
+
+Not someday. Not bureaucratically. A number small enough to fit inside a mother's bloodstream.
+
 "Who authorized the reroute?" Mara asked.
 
 The clerk shook her head. "Don't ask me things that make me answer with my face."
@@ -223,7 +235,7 @@ Mara left with less paper than she wanted and more certainty than she liked. Off
 
 In the stairwell her phone buzzed with a message from an unknown number.
 
-If you want the hidden queue, stop pretending this is a courtroom problem.
+If you want the hidden queue, stop pretending this is a courtroom problem. Your son is pre-cleared when the dome order lands.
 
 Below it, an address in the PATH and a time.
 
@@ -259,7 +271,17 @@ He recovered. "I am not authorized to disclose scheduling."
 
 Another pause. Another answer.
 
-Active contract. Three months old. Conditional acceleration under heat emergency provisions.
+Active contract. Three months old. Pre-cleared for emergency reserve compatibility review. Conditional acceleration under heat emergency provisions.
+
+"How long from emergency declaration to extraction?" she asked.
+
+"That depends on recipient need and donor readiness."
+
+"How long."
+
+The administrator adjusted his cuffs. "In some cases twenty-four hours. In others less."
+
+There it was: the polite timetable for losing him.
 
 Mara stared at the secure tablet on his desk and saw reflected in its dark screen what the original sale had done to her face: the fine papering at the jawline, the silver in her hair that had arrived in clumps after Nico's surgery, the exhaustion that sat now in her skin like weather. Fifteen years paid in advance and still accruing interest.
 
@@ -275,7 +297,15 @@ Mara stared at the secure tablet on his desk and saw reflected in its dark scree
 
 Security arrived then, two guards with practiced sympathy and open hands. The administrator gestured as though summoning weather he regretted but could not control.
 
-On the way out she caught sight of a corridor board listing stabilization bays. One name had been cleared from the screen but not fully, a ghost of letters beneath the wipe. Krysik. Owen had come through here. So would Nico if she let the process remain process.
+On the way out she caught sight of a corridor board listing stabilization bays and emergency-preparedness assignments. One name had been cleared from the screen but not fully, a ghost of letters beneath the wipe. Krysik. Owen had come through here.
+
+Below it, on a second column, Vale, N. flashed beside a preparedness orientation room number.
+
+The door at the end of the hall opened just long enough for three young Civic Resilience volunteers to emerge in blue cooling-station shirts. Nico was among them, lanyard at his throat, listening too intently to a supervisor with a tablet. He looked up at the sound of Mara arguing with security. Their eyes met.
+
+For a beat neither moved. Then the supervisor touched Nico's elbow and steered him toward a side corridor marked AUTHORIZED STAFF ONLY.
+
+He did not pull away.
 
 Outside, heat lifted from the parking lot in visible waves. Mara stood with her pulse knocking against her throat and understood the clock at last. Nico had signed three months ago. The emergency powers clause meant the coming heat dome was not background; it was opportunity. The city would call for sacrifice and the system would choose whose future answered.
 
@@ -526,6 +556,14 @@ From the far bay a young woman with adhesive still on her throat tried to sit up
 "Voluntary?" Mara asked.
 
 Safiya's expression made clear what she thought of the word.
+
+Two staff members were arguing in low voices by the medication cart.
+
+"I'm not signing another downgrade," one said. "You want it, page Lise."
+
+"Lise already filed the grievance," the other answered. "Union says document everything and don't touch the reserve cases alone."
+
+The first nurse glanced toward the monitors, jaw clenched. "By the time documentation matters, the donor's gone."
 
 Alarms pinged from a side hall. For one brief second Mara heard, under the machine noise, the same cough Owen had made in court. The clinic had trained her body faster than memory could. Her hands went cold.
 
@@ -957,6 +995,18 @@ Private-clinic patrons.
 
 Not just hospitals. A class.
 
+Safiya swore under her breath at a second monitor. "They've pushed tomorrow's reserve list into pre-op review already."
+
+"Names?" Mara asked.
+
+"Mostly coded. Wait."
+
+Safiya opened the compatibility queue.
+
+Vale, N. PREPAREDNESS STATUS: GREEN.
+
+Mara did not feel the cold anymore.
+
 Anton stopped abruptly over one file. His face lost colour.
 
 "What?" Mara asked.
@@ -965,11 +1015,23 @@ He turned the screen toward her. A continuity allocation tied to one of the earl
 
 "They kept building on her," he said.
 
-There was no time for gentleness. "Will you testify?"
+There was still no time for gentleness. "Will you testify?"
 
 He looked at the names again, at the donor codes opposite them, and something in him finally chose destruction over salvage.
 
 "Yes," he said.
+
+"Publicly?" Mara asked.
+
+"Publicly."
+
+Safiya was already copying the queue list. "Take the labour memo too."
+
+"What labour memo?"
+
+She pointed at a correspondence folder. Unsafe staffing complaint. Emergency extraction overrides disputed by clinic nurses' local. Internal advice: delay response until after heat event.
+
+Mara copied that as well. Proof of theft was one thing. Proof that people inside the machine had already begun refusing it was another.
 
 Security alerts flickered amber on the wall.
 
@@ -981,7 +1043,7 @@ On the loading ramp, lungs burning in the warm night, Mara checked the drive in 
 
 It didn't. The names remained.
 
-For the first time she held something heavy enough to break not a clinic but a narrative.
+So did Nico's queue status. So did the labour complaint. For the first time she held something heavy enough to break not a clinic but a narrative, and maybe heavy enough to split the clinic from itself.
 
 ## Chapter 18
 
@@ -999,7 +1061,7 @@ Celia appeared by screen from the operations center, grave and immaculate.
 
 The adjudicator, sweating through his collar, held up a hand for order he did not possess.
 
-Mara laid out the ledger pattern: reroutes, protected matches, donor overrides. She did not yet name the elite recipients in open session, but everyone in the room understood names existed and were near. The ministry requested recess, then confidentiality review, then independent verification, then every other procedure by which truth could be slowed until it became weather.
+Mara laid out the ledger pattern: reroutes, protected matches, donor overrides. She did not yet name the elite recipients in open session, but everyone in the room understood names existed and were near. Then she added the unanswered labour grievance and the internal advice to delay response until after the heat event. That changed the room. Ministry counsel conferred with a different kind of urgency when the theft stopped being only moral and became labour exposure. They requested recess, then confidentiality review, then independent verification, then every other procedure by which truth could be slowed until it became weather.
 
 At last the adjudicator cleared his throat.
 
@@ -1019,7 +1081,11 @@ And there it was. Proof existed, but the state moved faster than proof mattered.
 
 Mara stepped into the corridor with the drives in her bag and realized she had just achieved the bureaucratic version of victory: enough evidence to alarm everyone, not enough protection to stop the knife already descending.
 
-Her phone lit with an automated program notice.
+Her phone lit first with an unlisted clinic number.
+
+Don't trust formal delay. Staff are being told to move reserve-compatible donors before outside review lands. If you go public, go all the way.
+
+Then the automated program notice arrived.
 
 Participant Vale, N. moved to emergency readiness.
 
@@ -1069,6 +1135,14 @@ She frowned.
 
 She almost told him she did not know how. Instead she wrote down the names he gave her for two reporters, one oversight lawyer, and a retired ethics chair who had lately become difficult. Shared risk, she thought with distaste and growing necessity. Shared risk or another private altar.
 
+"And the clinic staff?" she asked.
+
+Anton hesitated. "There is a union steward named Lise Fournier. She has been trying to stop undocumented reserve extractions for months. If she believes command is cracking, she can freeze a floor faster than any ministerial review."
+
+"Will she trust me?"
+
+"Not initially," he said. "But she may trust evidence and a live camera."
+
 ## Chapter 20
 
 [Scene ID: S020]
@@ -1084,6 +1158,14 @@ An investigative reporter named Lena Orlov reviewed the ledgers at a scarred tab
 "If it verifies and we hold for legal scrub until morning, it lands with names instead of innuendo."
 
 Morning. A civilised word for a potentially fatal delay.
+
+Mara used Anton's contacts while Lena's researchers worked. The oversight lawyer agreed to file an emergency preservation motion if publication went live. The retired ethics chair agreed to appear on air and say, in full academic sentences, that reserve continuity had become class triage. Lise Fournier did not agree to anything. She listened in hard silence while Mara described the queue, the grievance trail, and Nico's status.
+
+"If you publish without enough proof," Lise said, "they'll call us hysterics and keep cutting."
+
+"If I wait," Mara said, "they take my son tonight."
+
+A pause. Then: "If it goes live, my people stop touching undocumented reserve cases. Not all of them will hold. Enough might."
 
 Before Mara could answer, her phone rang from a blocked number.
 
@@ -1117,7 +1199,11 @@ Not justice. Just restoration for the chosen wounded.
 
 When she returned, Lena looked up. "Problem?"
 
-Mara sat. Her mouth tasted metallic. "Opportunity," she said, and hated the word.
+Mara sat. Her mouth tasted metallic. "The province just offered to buy my family back."
+
+Lena absorbed that without flinching. "And?"
+
+Mara looked at the verification notes, the contact sheet, the queue printout with Nico's name reduced again to a category. "And now we know exactly what story they're protecting."
 
 ## Chapter 21
 
@@ -1145,11 +1231,23 @@ Safiya came back from a side corridor grim and sweating. "Surgical floor. Locked
 
 Of course. Proof had not paused the machine. It had made it efficient.
 
+Mara's phone rang again. The unlisted clinic number.
+
+"This is Lise," the voice said over corridor noise. "Publication hit the internal feeds. Some staff are refusing undocumented reserve prep, but management is pushing the compatible donors through before the stop order hardens."
+
+"Can you hold Nico's floor?"
+
+"Not alone. I can make them write every command down. I can make them slow."
+
+"Do it."
+
+"Get me witnesses," Lise said, and hung up.
+
 Mara's phone buzzed with a scheduled text from Celia's office.
 
 Private resolution remains available for thirty minutes.
 
-The message was so naked she almost laughed. Instead she looked through the glass wall toward the bank of elevators and imagined, floor by floor, the narrowing path to her son. All the procedures had failed at once: legal process, private bargaining, strategic delay. What remained was exposure. Not as tactic anymore. As the only language the institution had not yet budgeted as manageable.
+The message was so naked she almost laughed. Instead she looked through the glass wall toward the bank of elevators and imagined, floor by floor, the narrowing path to her son. All the procedures had failed at once: legal process, private bargaining, strategic delay. What remained was exposure tied to live refusal. Not as tactic anymore. As the only language the institution had not yet budgeted as manageable.
 
 "Publish everything," she said to Lena when the reporter answered. "Now. Names if you have them. No morning."
 
@@ -1167,7 +1265,7 @@ Celia sat beneath provincial flags at the broadcast chamber, flanked by clinicia
 
 They had not expected witnesses willing to stop surviving politely.
 
-Mara arrived with Safiya, Anton, Daniel, and Lena's live publication already detonating across every screen in the building. Names crawled under headlines. Reserve diversions. Executive continuity beneficiaries. Donor overrides in collapse cases. By the time the minister began her opening statement, the chamber was full of the wrong kind of silence.
+Mara arrived with Safiya, Anton, Daniel, and Lena's live publication already detonating across every screen in the building. Names crawled under headlines. Reserve diversions. Executive continuity beneficiaries. Donor overrides in collapse cases. The oversight motion had already been filed. The ethics chair was on another network calling the system ungovernable. By the time the minister began her opening statement, the chamber was full of the wrong kind of silence.
 
 "Extraordinary systems require difficult stewardship," Celia said.
 
@@ -1175,11 +1273,11 @@ Mara arrived with Safiya, Anton, Daniel, and Lena's live publication already det
 
 Everything after that moved with the unstable speed of truth finally finding infrastructure.
 
-Safiya testified first, plain and unsparing, about falsified stability reports and coerced renewals. She did not cleanse herself in the telling. That gave the account its force. Anton followed with system architecture, reserve categories, protected matches, and the internal memos that proved elite diversion was not corruption at the margins but planned continuity for the already powerful. Daniel spoke last among them, voice shaking once and then holding, about Nico's discovery of Mara's old contract and the family silence that made sacrifice look hereditary.
+Safiya testified first, plain and unsparing, about falsified stability reports and coerced renewals. She did not cleanse herself in the telling. That gave the account its force. Anton followed with system architecture, reserve categories, protected matches, and the internal memos that proved elite diversion was not corruption at the margins but planned continuity for the already powerful. Halfway through his testimony Lise Fournier appeared by remote link from a staff room inside the clinic and confirmed that nurses had been ordered to proceed on undocumented reserve overrides while union grievances sat unanswered. Daniel spoke last among them, voice shaking once and then holding, about Nico's discovery of Mara's old contract and the family silence that made sacrifice look hereditary.
 
 Mara put Owen Krysik back into the room as a person. She named the transport chair, the refusal, the whisper. She laid his case beside the ledgers and let the pattern make itself.
 
-Across the chamber, staff phones began buzzing in sequence. Clinic unions. Oversight notices. Resignation rumours. An injunction from a federal privacy tribunal. Somewhere on the surgical floor, somebody was learning that the story protecting them had collapsed in public and that obedience might now be evidence.
+Across the chamber, staff phones began buzzing in sequence. Clinic unions. Oversight notices. Resignation rumours. An injunction from a federal privacy tribunal. A labour directive ordering staff to document and suspend undocumented reserve procedures. Somewhere on the surgical floor, somebody was learning that the story protecting them had collapsed in public and that obedience might now be evidence.
 
 Celia tried, once, to recover the frame. "If you suspend all transfers tonight, people will die."
 
@@ -1187,7 +1285,7 @@ Celia tried, once, to recover the frame. "If you suspend all transfers tonight, 
 
 The line went everywhere at once. She could tell from the room.
 
-A shutdown review order hit the hearing feed before adjournment. Not enough to save Nico by itself. Enough to fracture command.
+A shutdown review order hit the hearing feed before adjournment, followed seconds later by a temporary labour-safety stand-down on contested reserve extractions. Not enough to save Nico by itself. Enough to fracture command in the exact rooms where command had relied on speed.
 
 As cameras surged and security split its loyalties in real time, Safiya leaned toward Mara and said, "Now. While everyone decides which future to belong to."
 
@@ -1225,7 +1323,7 @@ The official blinked as if she had declined physics. "Then your son's case may n
 
 "Not by your paperwork."
 
-Mara stepped past him while he was still parsing refusal. Behind her, someone shouted that the union steward was on line two, that cameras had reached the lower lobby, that all elective and emergency reserve extractions were under immediate suspension pending review. Doors started opening all along the corridor, not out of courtesy but confusion. Confusion, she discovered, was a kind of justice when systems relied on smoothness to wound.
+Mara stepped past him while he was still parsing refusal. Behind her, someone shouted that the union steward was refusing sign-off, that cameras had reached the lower lobby, that the labour stand-down covered any undocumented reserve case, that all elective and emergency reserve extractions were under immediate suspension pending review. Doors started opening all along the corridor, not out of courtesy but because the chain of obedience had been cut in three places at once. Confusion, she discovered, was a kind of justice when systems relied on smoothness to wound.
 
 Nico lay on a prep bed in partial sedation, monitors on, IV not yet running. His eyes opened slowly when she reached him.
 
@@ -1243,7 +1341,7 @@ He stared at her, trying to assemble meaning through the sedative haze.
 
 "Then why are they stopping?"
 
-Outside the room voices rose, one of them Safiya's, another a nurse refusing to proceed without written clearance that no longer existed. Mara took Nico's hand carefully around the monitor leads.
+Outside the room voices rose, one of them Safiya's, another Lise's over speakerphone, another a nurse refusing to proceed without written clearance that no longer existed. Mara took Nico's hand carefully around the monitor leads.
 
 "Because they don't get to buy us with the same story twice," she said.
 
