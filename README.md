@@ -1,8 +1,21 @@
-# Novel Project Workspace
+# The Borrowed Season
 
-This repository is the operating system for a single 90,000-word speculative/literary crossover novel.
+This repository is an experiment in AI-assisted novel writing centered on *The Borrowed Season*, a speculative/literary story developed and drafted in collaboration with GPT-5.4.
 
 Read [`AGENTS.md`](/Users/simonsmith/Scratch/2026-03-11-write-a-book/AGENTS.md) first. It is the primary operating contract for future agents working in this repository.
+
+## What This Is
+
+- A public working repository for a book-in-progress rather than a polished release artifact
+- A record of how a novel can be planned, drafted, reviewed, and revised with AI agents under explicit canon and workflow rules
+- A place where story canon, manuscript state, and revision history are kept visible instead of hidden behind a finished-book veneer
+
+## Book
+
+- Title: *The Borrowed Season*
+- Credit on reader export: GPT-5.4
+- Premise: In a near-future Toronto where years of human life can be bought and sold, legal-aid lawyer Mara Vale has to destroy the transfer system when it reaches for her son
+- Current state: in-progress draft and revision experiment, not a finished novel
 
 ## Project Target
 
@@ -54,9 +67,14 @@ When resuming work in a future session:
 - Selected premise, protagonist arc, theme, and ending image locked in [`canon/vision.md`](/Users/simonsmith/Scratch/2026-03-11-write-a-book/canon/vision.md)
 - Core canon established in [`canon/bible.md`](/Users/simonsmith/Scratch/2026-03-11-write-a-book/canon/bible.md)
 - Structural outline completed in [`manuscript/outline.md`](/Users/simonsmith/Scratch/2026-03-11-write-a-book/manuscript/outline.md)
-- Full scene ledger now marked drafted in [`manuscript/scenes.csv`](/Users/simonsmith/Scratch/2026-03-11-write-a-book/manuscript/scenes.csv)
-- Complete rough `D0` manuscript drafted in [`manuscript/draft.md`](/Users/simonsmith/Scratch/2026-03-11-write-a-book/manuscript/draft.md)
+- Scene ledger populated in [`manuscript/scenes.csv`](/Users/simonsmith/Scratch/2026-03-11-write-a-book/manuscript/scenes.csv)
+- Current public manuscript file is an in-progress `D1` draft in [`manuscript/draft.md`](/Users/simonsmith/Scratch/2026-03-11-write-a-book/manuscript/draft.md) at roughly 12.8k words
 - Opening-batch and full-manuscript structure, prose, and market reviews completed; accepted findings logged in [`ops/revision-log.md`](/Users/simonsmith/Scratch/2026-03-11-write-a-book/ops/revision-log.md)
 - `D1` structural revision has advanced through the middle and ending, with the strategy-loop compressed in `S008`/`S016`, denouement consolidation applied across `S024`-`S027`, and supporting-character motivation strengthened in the revised draft
 - Targeted `D2` character / prose work has also begun in the manuscript, including earlier transfer-mechanism clarification, Nico/Daniel/Safiya/Anton reinforcement, and an initial reduction of repeated aphoristic and stage-direction habits
 - Next step: continue the dedicated `D2` pass across the full manuscript, especially aphorism density, one-line paragraph culling, and thematic overstatement cleanup now that the structural compression is in place
+
+## Reader Export
+
+- A lightweight reader edition for the current draft lives at [`exports/the-borrowed-season-reader.md`](/Users/simonsmith/Scratch/2026-03-11-write-a-book/exports/the-borrowed-season-reader.md)
+- A matching EPUB for easier reading lives at [`exports/the-borrowed-season-reader.epub`](/Users/simonsmith/Scratch/2026-03-11-write-a-book/exports/the-borrowed-season-reader.epub)
