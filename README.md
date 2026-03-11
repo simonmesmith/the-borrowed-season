@@ -2,6 +2,8 @@
 
 This repository is the operating system for a single 90,000-word speculative/literary crossover novel.
 
+Read [`AGENTS.md`](/Users/simonsmith/Scratch/2026-03-11-write-a-book/AGENTS.md) first. It is the primary operating contract for future agents working in this repository.
+
 ## Project Target
 
 - Market lane: literary crossover with commercial readability
@@ -9,14 +11,12 @@ This repository is the operating system for a single 90,000-word speculative/lit
 - Publishing path: lean self-publishing
 - Pace: fast release without sacrificing core structural quality
 
-## Working Rules
+## Repository Layout
 
 - `canon/` is the source of truth for story facts.
 - `manuscript/` contains the outline, scene ledger, and active draft.
 - `ops/` contains workflow rules, review roles, checklists, and logs.
 - [`ops/implementation-plan.md`](/Users/simonsmith/Scratch/2026-03-11-write-a-book/ops/implementation-plan.md) preserves the original execution plan that established this workspace.
-- No draft change that alters story facts is complete until the canon is updated or the change is rejected.
-- All scene-level work must use stable `scene_id` values from [`manuscript/scenes.csv`](/Users/simonsmith/Scratch/2026-03-11-write-a-book/manuscript/scenes.csv).
 
 ## Milestones
 
@@ -41,11 +41,12 @@ This repository is the operating system for a single 90,000-word speculative/lit
 
 When resuming work in a future session:
 
-1. Read this file.
-2. Read [`canon/vision.md`](/Users/simonsmith/Scratch/2026-03-11-write-a-book/canon/vision.md) and [`canon/bible.md`](/Users/simonsmith/Scratch/2026-03-11-write-a-book/canon/bible.md).
-3. Read [`ops/agent-playbook.md`](/Users/simonsmith/Scratch/2026-03-11-write-a-book/ops/agent-playbook.md) and [`ops/checklists.md`](/Users/simonsmith/Scratch/2026-03-11-write-a-book/ops/checklists.md).
+1. Read [`AGENTS.md`](/Users/simonsmith/Scratch/2026-03-11-write-a-book/AGENTS.md).
+2. Read this file.
+3. Read [`canon/vision.md`](/Users/simonsmith/Scratch/2026-03-11-write-a-book/canon/vision.md) and [`canon/bible.md`](/Users/simonsmith/Scratch/2026-03-11-write-a-book/canon/bible.md).
 4. Inspect [`ops/decision-log.md`](/Users/simonsmith/Scratch/2026-03-11-write-a-book/ops/decision-log.md) and [`ops/revision-log.md`](/Users/simonsmith/Scratch/2026-03-11-write-a-book/ops/revision-log.md) for unresolved changes.
-5. Only then continue concept work, outlining, drafting, or revision.
+5. Read [`ops/agent-playbook.md`](/Users/simonsmith/Scratch/2026-03-11-write-a-book/ops/agent-playbook.md) if the task needs multi-agent review coordination.
+6. Only then continue concept work, outlining, drafting, or revision.
 
 ## Current Status
 

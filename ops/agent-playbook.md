@@ -2,6 +2,8 @@
 
 This file defines how the primary writer and specialist agents collaborate without corrupting voice or canon.
 
+Read [`AGENTS.md`](/Users/simonsmith/Scratch/2026-03-11-write-a-book/AGENTS.md) first. This file is subordinate to the repository-wide operating contract and focuses only on multi-agent collaboration patterns.
+
 ## Global Rules
 
 - The primary writer owns final text, canon updates, and conflict resolution.
