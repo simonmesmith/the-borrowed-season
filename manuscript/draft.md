@@ -359,6 +359,12 @@ Mara wanted defiance and found only fatigue. "I saved his life."
 
 Ruth set down the watch spring she had been holding. "That you mistook the bill for the blessing. That is what they count on. They turn a desperate act into family mythology, and then the next person volunteers to make the story tidy."
 
+"The heat order lands tomorrow," Mara said. "The clinic told me once it does, they can move him inside a day. Maybe less."
+
+Ruth reached for the little radio near the lamp and turned up the weather bulletin until the announcer's calm voice filled the loft: dome conditions likely by midnight, cooling centers expanding, emergency authority expected.
+
+"They always sound most reasonable when they're about to ask for bodies," Ruth said, and turned it off.
+
 Outside, a streetcar bell clanged as if from another century. Mara looked at the trays of stopped pendulums and broken faces, each one proof that measured time was just a machine somebody built and somebody else failed to maintain.
 
 "He asked if you were frightened after," Ruth said.
@@ -366,6 +372,8 @@ Outside, a streetcar bell clanged as if from another century. Mara looked at the
 "And?"
 
 "I said yes. I said you were so frightened you started calling it practical."
+
+"I also told him being saved did not make him responsible for finishing the payment. He cried anyway."
 
 The words landed with humiliating accuracy.
 
@@ -433,6 +441,12 @@ Safiya nodded. "Civic Resilience runs two lists under heat authority. Public vol
 
 That sentence made Mara look up sharply. Safiya did not flinch from it.
 
+"When the dome order lands," Safiya said, "the public list becomes cover. Volunteers get re-screened for resilience. Protected matches get pushed to readiness. First review overnight. Second by morning handoff. If recipient demand is ugly enough, they do not wait for daylight."
+
+"How long does he have?"
+
+"Long enough to make process feel insulting."
+
 "Why help me?" Mara asked.
 
 "Because I spent five years watching paperwork turn coercion into signatures. Because Krysik isn't the first. Because someone with your surname is being pulled toward a major extraction, and if that doesn't make even a legal-aid lawyer dangerous, nothing will."
@@ -441,7 +455,7 @@ Mara hated almost everything about the method. The secrecy. The theft. The need.
 
 "What do you need from me?"
 
-"For once? Not permission. Just follow-through."
+"For once? Not permission. Just follow-through." Safiya adjusted the courier bag on her shoulder. "Tomorrow's cooling-station shifts are soft intake. They watch who obeys, who calms the room, who looks grateful to be chosen. If he's still reporting, they're already building the chart they'll use to move him."
 
 ## Chapter 7
 
@@ -465,6 +479,16 @@ If she crossed the roof now he would bolt or harden or smile that polite volunte
 
 The supervisor touched Nico's elbow lightly while speaking.
 
+Then she handed him a new lanyard in a clear sleeve. Nico read whatever was clipped behind the plastic and went still. Not with fear. With the concentrated seriousness he had worn before childhood medical procedures, the face that said he had decided not to make anyone else's job harder.
+
+Mara shifted closer behind a mist tank until the supervisor turned the tablet toward him. The screen flashed just long enough.
+
+READINESS ORIENTATION
+NIGHT INTAKE WINDOW: 21:40
+REPORT DIRECTLY AFTER SHIFT
+
+Nico nodded.
+
 Ownership, disguised as teamwork.
 
 Mara memorized the woman's name badge and the vehicle number on the supply cart beside her. Then she left without letting Nico see her.
@@ -475,7 +499,7 @@ The cooling station had answered a question she had not known how to ask. Nico w
 
 He looked proud up there.
 
-She was old enough to know pride could be the leash.
+She was old enough to know pride could be the leash. Now she knew where the leash ended.
 
 ## Chapter 8
 
@@ -483,9 +507,9 @@ She was old enough to know pride could be the leash.
 
 That evening the apartment filled with too many strategies and not enough air.
 
-Daniel arrived first with groceries Mara had not asked for and would still use. Safiya came twenty minutes later, damp-haired from the tunnels, carrying a drive sealed in plastic as if water and law were equally hostile environments. The three of them stood around the kitchen table under the weak spin of the fan and reviewed, in ugly sequence, what they knew.
+Daniel arrived first with groceries Mara had not asked for and would still use. Safiya came twenty minutes later, damp-haired from the tunnels, carrying a drive sealed in plastic as if water and law were equally hostile environments. Mara put the cooling-station vehicle number, supervisor name, and intake window on a legal pad between them. The three of them stood around the kitchen table under the weak spin of the fan and reviewed, in ugly sequence, what they knew.
 
-Active contract. Emergency acceleration clause. Hidden queue. Heat dome expected within forty-eight hours.
+Active contract. Emergency acceleration clause. Hidden queue. Heat dome expected by midnight. Readiness intake at 21:40 the next night if the schedule held, sooner if the declaration moved faster than forecast.
 
 "Then we file for injunction and stay inside process," Daniel said, as if the courts had not spent the week demonstrating their speed for wealthy emergencies and their philosophy for all others.
 
@@ -513,7 +537,13 @@ The sentence was unfair and true enough to wound.
 
 Daniel picked up his keys but did not leave. "If you push too hard, they'll move him faster."
 
-"They already can."
+"They're moving him tomorrow night," Mara said. "I saw the intake order on the roof."
+
+Daniel's face emptied.
+
+"Then we go get him," he said. "Tonight. We bring him here, we call counsel, we call whoever has to be called."
+
+"And when he refuses because he thinks disappearing is adulthood?" Mara asked. "And when they frame it as a panic episode from an unstable family?"
 
 Safiya set the plastic-sealed drive on the table. "Then stop asking permission from the schedule they're using to bury him."
 
@@ -577,6 +607,12 @@ Footsteps approached. Safiya snapped the monitor dark and steered a cart between
 
 "Then downgrade the borderline donors."
 
+"And clear tomorrow's preparedness list before night intake," the other added. "Reserve balancing wants the green donors ready before the dome peaks."
+
+"Including the legacy cardiac kid?"
+
+"Especially him. Executive continuity is leaning."
+
 Borderline donors. As if the border in question were not between body and ruin.
 
 When the corridor cleared, Mara exhaled slowly. The clinic was not abusing its rules around the edges. The abuse had become the rule, repeated often enough to be entered as maintenance. Every future scene in court, every ministry statement about regrettable excess, would try to isolate Owen as anomaly. The ward had just told her otherwise in rows.
@@ -585,7 +621,7 @@ On the way out, Safiya slipped a drive from the terminal into her bag.
 
 "What was that?" Mara asked.
 
-"Follow-through."
+"Queue snapshots," Safiya said. "Enough to prove tomorrow isn't hypothetical."
 
 ## Chapter 10
 
@@ -651,6 +687,14 @@ Anton looked past her at the darkening city. "There are pools even I don't have 
 
 "No," he said quietly. "It isn't."
 
+He hesitated, then reopened a timing dashboard he had clearly meant to keep to himself. Queue review, reserve balancing, readiness lock. Time stamps ran down the side like a metronome with bad intentions.
+
+"If a candidate is already pre-cleared," he said, "the overnight balancing cycle can move him to green before any disclosure order is even served. After morning lock, only ministerial override or internal floor refusal slows the extraction chain."
+
+"Tomorrow night," Mara said.
+
+Anton met her eyes. That was answer enough too.
+
 He would not hand her everything. Men like Anton called that restraint. But he had confirmed the existence of a protected reserve layer the public never saw, and his shock at Nico's age had been genuine enough to matter.
 
 The architecture was wider than a bad clinic. It had floors.
@@ -659,7 +703,7 @@ The architecture was wider than a bad clinic. It had floors.
 
 [Scene ID: S011]
 
-The judge gave her forty-eight hours and called it balance.
+The judge gave her until noon the next day and called it balance.
 
 Mara stood at counsel table under the stale breath of courtroom ventilation while ministry counsel spoke of social trust, emergency stability, and the danger of inflaming public panic with incomplete records. The phrases landed in the room like upholstered furniture. Everything soft. Everything heavy.
 
@@ -669,9 +713,9 @@ Mara stood at counsel table under the stale breath of courtroom ventilation whil
 
 "Nineteen-year-olds in program custody tend not to have excellent access to independent advice."
 
-The judge pinched the bridge of her nose. Heat had taken the starch out of everyone except the ministry. "I am ordering limited disclosure of Krysik's consent chain and Civic Resilience scheduling authority as applied to Mr. Vale. Forty-eight hours."
+The judge pinched the bridge of her nose. Heat had taken the starch out of everyone except the ministry. "I am ordering limited disclosure of Krysik's consent chain and Civic Resilience scheduling authority as applied to Mr. Vale. Materials to be produced by noon tomorrow."
 
-Forty-eight hours was long enough for the weather to do the ministry's work for it.
+Noon tomorrow was still long enough for the weather to do the ministry's work for it.
 
 Outside the courtroom reporters were already clustering around another case, one involving cooling-center closures and three deaths in east-end housing. The whole city was beginning to smell singed at the edges. Mara descended the courthouse steps into light bright enough to hurt and checked her phone.
 
@@ -681,7 +725,7 @@ Safiya met her at the bottom step with the manner of a woman who considered opti
 
 "Legally? Decorative."
 
-Safiya took the order, skimmed it, and laughed once without humour. "Narrow disclosure window. Expiration tied to active scheduling. They are absolutely planning to outrun this."
+Safiya took the order, skimmed it, and laughed once without humour. "Narrow disclosure window. Noon production, which means they'll move the donors overnight and spend the morning arguing the file is moot."
 
 Mara looked back up at the building. Courts were honest in one way at least: they displayed time as architecture. Steps, queues, adjournments, numbered rooms. The whole place taught the body to wait. But waiting was only neutral if the clock on the other side was neutral too.
 
@@ -727,6 +771,10 @@ There it was. The seduction beneath the threat. You are one of our exemplary wou
 
 Mara stood and moved toward the dashboard wall before anyone could stop her. On one display a reserve-allocation map pulsed red over the city. Hospital clusters were marked. So were private towers. Government residences. Corporate continuity suites. The labels were coded, but not enough.
 
+On another screen an intake ladder rolled upward by the hour. Amber entries shifted to green as readiness confirmations arrived. One line flashed briefly before a staffer tried to minimize it.
+
+VALE, N. NIGHT INTAKE CONFIRMED
+
 "Those aren't ICU beds," she said.
 
 Security shifted somewhere behind her.
@@ -739,6 +787,8 @@ Celia remained seated. "Critical infrastructure includes more than hospitals."
 
 Mara turned. "For whom."
 
+"The city does not survive on sentiment," Celia said. "By tomorrow night, people will expect us to move faster than outrage."
+
 For one second the minister allowed herself the truth of contempt. Not for the poor, exactly. For anyone still naive enough to ask questions in moral rather than managerial language.
 
 When Mara left, she carried no paper. She carried something better and worse: certainty that the conspiracy was not leakage or excess. It was design. Years taken from one kind of body had been routed upward during crisis and explained as civilization.
@@ -749,7 +799,7 @@ When Mara left, she carried no paper. She carried something better and worse: ce
 
 She caught Nico between trains.
 
-The platform was half-empty, washed in the exhausted yellow of late service and heat. Fans pushed warm air along the tunnel with no ambition. Nico saw her coming and knew immediately there was no harmless reason for it.
+The platform was half-empty, washed in the exhausted yellow of late service and heat. Fans pushed warm air along the tunnel with no ambition. The intake time from the roof still burned in Mara's mind: 21:40. Nico saw her coming and knew immediately there was no harmless reason for it.
 
 "You shouldn't be here," he said.
 
@@ -805,6 +855,12 @@ There it was. Not rebellion. Devotion distorted into transaction.
 
 "Yes. And that doesn't make your body collateral."
 
+"Tomorrow is only intake," he said, as if the diminutive could save him. "Orientation, labs, maybe prep. It doesn't even have to go all the way unless the reserve call comes through."
+
+"They've already coloured your chart green."
+
+His silence gave her the rest.
+
 The train lights appeared far down the tunnel, then stalled. Delay. Everywhere, delay.
 
 Nico's voice dropped. "You always make yourself the wall. You never let anybody else pay anything."
@@ -817,9 +873,9 @@ The sentence hit with Ruth's accuracy and his own. For a moment Mara could not a
 
 When the train finally screamed in, Nico stepped back.
 
-"Don't come to the station tomorrow," he said. "It won't help."
+"Don't come to the station tomorrow," he said. "If you make a scene they'll mark me unstable and move me out of volunteer track now. At least this way I get to choose how I walk in."
 
-"Tomorrow what?"
+"Tomorrow what, exactly?"
 
 But he was already inside the opening doors, looking at her through the streaked glass with the expression of somebody who had mistaken surrender for adulthood and did not yet know how to step back from the bargain.
 
@@ -863,7 +919,11 @@ Ruth's face closed around something hard and ancient. "Then you refuse the terms
 
 "That's idealism."
 
-"No. That's repair. Different craft."
+"No. That's repair. Different craft." Ruth leaned back. "And you stop planning like you are the only available tool. Who knows now?"
+
+"Safiya. Daniel. Anton, sort of."
+
+"Good. Make them stand in the room with you. Private sacrifice is the province's favourite genre. Force them into an ensemble piece."
 
 Mara sat with that. In the loft every clock had once been broken in a specific way and opened by someone willing to look directly at the mechanism. Perhaps family grief was no nobler than that.
 
@@ -897,7 +957,17 @@ That almost derailed her. He used humour rarely enough for it to land like grief
 
 "He asked about the surgery, the financing, why your health changed after," Daniel said. "I told him pieces. Not enough. I thought if I didn't dramatize it he'd let it go."
 
-"You thought omission would protect him."
+He pulled his phone from the counter and held it out. "He texted me this afternoon from the station."
+
+Mara took it.
+
+If Mum asks, don't tell her the time. She'll come alone and turn it into a blood sport.
+
+Beneath it, an automated Civic Resilience reminder: NIGHT INTAKE 21:40. PREPAREDNESS TRACK. FAILURE TO REPORT MAY RESULT IN CUSTODIAL REVIEW.
+
+"You had this and still waited?" she asked.
+
+"You thought omission would protect him," Mara said.
 
 "Didn't you?"
 
@@ -927,6 +997,14 @@ Mara wanted to say nothing. Independence was still the fastest available narcoti
 
 "I need you to stop editing reality for comfort," she said. "And when this breaks open, I need you not to hide."
 
+"That's not all," Daniel said.
+
+She waited.
+
+"He told me if anything went wrong, there was a transfer stop in the tunnel after intake where volunteers cut through before routing upstairs. Said it once like a joke. I didn't understand what he was really telling me."
+
+Mara felt the scene shift under her feet. A route. Not salvation. But a route.
+
 He nodded once, not because he liked the terms but because at last they were terms.
 
 ## Chapter 16
@@ -935,7 +1013,7 @@ He nodded once, not because he liked the terms but because at last they were ter
 
 The safe room under the PATH had once been a maintenance office. Now it held folding chairs, a hot plate, three dead phones charging from a stolen strip, and enough contraband records to destabilize a province if anyone with power intended destabilization.
 
-Safiya spread donor logs across the table in neat rows. Mara sorted them by program code while the tunnel shook intermittently with trains overhead.
+Safiya spread donor logs across the table in neat rows. Mara sorted them by program code while the tunnel shook intermittently with trains overhead. Daniel's screenshot sat between them beside a hand-drawn map of the transfer stop he had finally remembered from Nico's joke.
 
 "If we leak partial files now," Safiya said, "they'll spend all day denying and all night shredding."
 
@@ -958,6 +1036,18 @@ The tunnel hummed around them.
 "Because eventually the edges were people I could name."
 
 The confession landed without theatre because theatre would have made it easier. Mara looked at the records between them and understood that the alliance had just improved by becoming dirtier. Purity was for propaganda. Truth usually arrived carrying fingerprints.
+
+"Daniel finally gave me Nico's intake notice," Mara said. "Tonight is no longer theory. He also gave me a route inside the tunnel transfer."
+
+"So we pull Nico at the stop," Safiya said.
+
+Mara imagined it: one mother, one courier, a frightened nineteen-year-old who still believed becoming useful was the same thing as consent. Even if they reached him, the system would absorb the scene as family instability and continue elsewhere.
+
+"No," she said. "Not unless it is the last available failure."
+
+Safiya looked at her sharply.
+
+"If I grab him alone, they make me the story," Mara said. "Damaged mother. Panicked family. One more woman trying to pay privately. I need the records first. I need the room bigger than us."
 
 "Do you still have access through your old credentials?" she asked.
 
